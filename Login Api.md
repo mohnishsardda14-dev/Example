@@ -71,4 +71,4 @@ Content Type: application/json
 
 File Upload API Flow
 
-The user logs into the application.After logging in, the user selects a file to upload.The application sends the file to the server using a POST API request.The server receives the request and performs validation on the uploaded file.If the file passes validation, it is successfully stored on the server.The server returns a 200 OK response for a successful upload.If the file fails validation or any error occurs during processing, the server returns a 400 Bad Request response.
+The user logs into the application.After logging in, the user selects a file to upload.The application sends the file to the server using a POST API request.The server receives the request and performs validation on the uploaded file.If the file passes validation, it is successfully stored on the server.The server returns a 200 OK response for a successful upload.If the file fails validation or any error occurs during processing, the server returns a 400 Bad Request responses.
